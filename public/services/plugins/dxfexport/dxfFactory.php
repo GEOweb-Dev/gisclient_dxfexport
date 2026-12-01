@@ -76,7 +76,7 @@ class dxfFactory implements iDxfFactory
 
 	private $handleHatches = 2000000; //offset degli handle per il draworder delle etitities
 	private $handleLines = 3000000; //offset degli handle per il draworder delle etitities	
-	private $handlePoints = 4000000; //offset degli handle per il draworder delle etitities	
+	private $handlePoints = 5000000; //offset degli handle per il draworder delle etitities	
 
 	public $debug = False; //abilita le informazioni di debug
 	public $dummy = NULL; //abilita le geometrie dummy
